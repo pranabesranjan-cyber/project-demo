@@ -1,2 +1,3 @@
 # project-demo
-my first repo
+This is my first repository
+Author - Pranabes Ranjan Pathak
